@@ -247,8 +247,8 @@
             <tr>
               <td>定期購入</td>
               <td><strong>プロプラン</strong>（月4,000ベル付与＋上記特典）</td>
-              <td>月額 980円</td>
-              <td>$6.99 / month</td>
+              <td>月額 1,180円</td>
+              <td>$7.99 / month</td>
             </tr>
             <tr>
               <td>単発購入（一般）</td>
@@ -259,14 +259,14 @@
             <tr>
               <td>単発購入（スタンダード限定）</td>
               <td>スタンダード限定追加ベル：1,000ベル / 3,000ベル / 6,000ベル<br>（※スタンダードプラン契約者のみ購入可能）</td>
-              <td>360円 / 960円 / 1,500円</td>
-              <td>$2.49 / $6.99 / $10.99</td>
+              <td>360円 / 980円 / 1,780円</td>
+              <td>$2.49 / $6.99 / $11.99</td>
             </tr>
             <tr>
               <td>単発購入（プロ限定）</td>
               <td>プロ限定追加ベル：1,000ベル / 3,000ベル / 6,000ベル<br>（※プロプラン契約者のみ購入可能）</td>
-              <td>290円 / 750円 / 1,180円</td>
-              <td>$1.99 / $5.49 / $8.49</td>
+              <td>300円 / 840円 / 1,580円</td>
+              <td>$2.29 / $5.99 / $9.99</td>
             </tr>
           </tbody>
         </table>
@@ -288,8 +288,8 @@
         1回の処理におけるAI加工・翻訳・画像抽出の対象文字数および出力文字数には所定の上限（最大10,000文字）があり、上限を超えるテキストは先頭からの所定文字数のみが対象となり、出力が上限に達した場合は文章が途中で終了することがあります。</li>
       <li><strong>【ベルの消費タイミングと仮消費・差額返還】：</strong>
         <ul>
-          <li>(1) AI加工および共有テキスト翻訳では、APIリクエスト送信の直前に所定のベルが確定消費されます。</li>
-          <li>(2) 画像からのテキスト抽出では、APIリクエスト送信の直前に所持ベルおよび選択モードに応じた最大上限ベルが一旦仮消費され、正常に抽出が完了した後に、実際の抽出文字数に応じた差額（未使用分）のベルが元の有効期限を維持したまま返還されます。なお、画像から文字が検出されなかった場合（0文字）であっても、画像解析処理の対価として所定の最小単位（10ベル）が消費されます。</li>
+          <li>(1) AI加工のうち「要約」および「共有テキストの翻訳」では、APIリクエスト送信の直前に所定のベルが確定消費されます。「校正」および「プロンプト加工」では、APIリクエスト送信の直前に入力文字量に応じた上限ベルが一旦仮消費され、正常に処理が完了した後に、実際の出力文字数（および出力トークン消費量）に応じた差額（未使用分）のベルが元の有効期限を維持したまま返還されます。</li>
+          <li>(2) 画像からのテキスト抽出では、APIリクエスト送信の直前に所持ベルおよび選択モードに応じた最大上限ベルが一旦仮消費され、正常に抽出が完了した後に、実際の抽出・翻訳文字数（および出力トークン消費量）に応じた差額（未使用分）のベルが元の有効期限を維持したまま返還されます。なお、画像から文字が検出されなかった場合（0文字）であっても、画像解析処理の対価として所定の最小単位（20ベル）が消費されます。</li>
         </ul>
       </li>
       <li><strong>【処理中断・通信エラー時のベル非返還（重要）】：</strong><br>
@@ -429,8 +429,8 @@
     <ol>
       <li><strong>Products and Pricing (US / JP):</strong>
         <ul>
-          <li><strong>Standard Plan (Monthly Subscription):</strong> $2.99/month (¥390/month) — Includes 1,000 Bells/month, permanent banner ad removal, unlimited TTS, and access to Standard add-on Bell packs ($2.49 for 1,000 Bells / $6.99 for 3,000 Bells / $10.99 for 6,000 Bells).</li>
-          <li><strong>Pro Plan (Monthly Subscription):</strong> $6.99/month (¥980/month) — Includes 4,000 Bells/month, permanent banner ad removal, unlimited TTS, and access to Pro add-on Bell packs ($1.99 for 1,000 Bells / $5.49 for 3,000 Bells / $8.49 for 6,000 Bells).</li>
+          <li><strong>Standard Plan (Monthly Subscription):</strong> $2.99/month (¥390/month) — Includes 1,000 Bells/month, permanent banner ad removal, unlimited TTS, and access to Standard add-on Bell packs ($2.49 for 1,000 Bells / $6.99 for 3,000 Bells / $11.99 for 6,000 Bells).</li>
+          <li><strong>Pro Plan (Monthly Subscription):</strong> $7.99/month (¥1,180/month) — Includes 4,000 Bells/month, permanent banner ad removal, unlimited TTS, and access to Pro add-on Bell packs ($2.29 for 1,000 Bells / $5.99 for 3,000 Bells / $9.99 for 6,000 Bells).</li>
           <li><strong>General One-Time Bell Packs (For non-subscribers):</strong> $3.49 (1,000 Bells) / $8.99 (3,000 Bells) / $14.99 (6,000 Bells).</li>
         </ul>
       </li>
@@ -444,7 +444,7 @@
     </div>
     <ol>
       <li><strong>Character Limits:</strong> AI text processing, translation, and image text extraction are limited to a maximum of 10,000 characters per execution.</li>
-      <li><strong>Consumption Timing:</strong> AI batch processing and shared text translation consume the required Bells immediately prior to sending the API request. Image text extraction provisionally deducts the maximum applicable Bells prior to sending the request and refunds any unused difference to the original expiration lot upon completion (a <strong>minimum of 10 Bells</strong> is consumed even if 0 characters are detected).</li>
+      <li><strong>Consumption Timing &amp; Refunds:</strong> In AI text processing, "Summarize" and "Shared Text Translation" permanently consume the required Bells immediately prior to sending the API request, whereas "Proofread" and "Custom Prompts" provisionally deduct the maximum Bells for the input text length prior to sending the request and refund any unused difference based on the actual output character count (and output token usage) to the original expiration lot upon completion. Image text extraction provisionally deducts the maximum applicable Bells prior to sending the request and refunds any unused difference based on the actual extracted or translated character count (and output token usage) to the original expiration lot upon completion (a <strong>minimum of 20 Bells</strong> is consumed even if 0 characters are detected).</li>
       <li><strong>No Refund Upon Interruption or Failure:</strong> <strong>If any AI, translation, or extraction process fails or is interrupted because the App moves to the background, is force-closed (task-killed), the device powers off, or network connectivity is lost or times out, any consumed or provisionally consumed Bells will NOT be refunded.</strong></li>
       <li><strong>No Warranty on AI Output:</strong> AI outputs are probabilistic and provided without any warranty of accuracy, completeness, or non-infringement.</li>
     </ol>
